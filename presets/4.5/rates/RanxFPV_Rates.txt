@@ -1,4 +1,3 @@
-
 #$ TITLE: RanxFPV Rates
 #$ FIRMWARE_VERSION: 4.5
 #$ CATEGORY: RATES
@@ -10,21 +9,14 @@
 
 #$ DESCRIPTION: <img src="https://yt3.googleusercontent.com/CyqPWp-RBkk5h-LCpf77HwqArMf4IuZ4fGdJ-Juh7U3G69BR2Od7QIeYovmKzejvJQvP_Dx4WEs=s160-c-k-c0x00ffffff-no-rj" width="150px" style="margin-left: auto; margin-right: auto; display: block;"/>
 #$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV rates
-#$ DESCRIPTION: -----------
+#$ DESCRIPTION: RanxFPV Rates
+#$ DESCRIPTION: -------------
 #$ DESCRIPTION: Mes rates, en cours de développement
 #$ DESCRIPTION: On va voir ce que cela donne
-#$ DESCRIPTION: 
-#$ DESCRIPTION: [YouTube](www.youtube.com/@RanxFPV)
-#$ DESCRIPTION: 
-#$ DESCRIPTION: [Instagram]
-#$ DESCRIPTION: 
-#$ DESCRIPTION: 
 #$ DESCRIPTION:
+#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV)
 #$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: 
-#$ DESCRIPTION:
-#$ WARNING: This rate preset will overwrite all the rate profiles 
+#$ WARNING: This rate preset will overwrite all the rate profiles
 #$ DISCUSSION: https://github.com/goulvant/betaflight/pulls
 
 # -- Begin RanxFPV Rates --
@@ -32,6 +24,7 @@
 rateprofile 0
 
 # rateprofile 0
+set rates_type = ACTUAL
 set rateprofile_name = Ranx
 set thr_mid = 35
 set thr_expo = 15
@@ -47,6 +40,7 @@ set yaw_srate = 63
 rateprofile 1
 
 # rateprofile 1
+set rates_type = ACTUAL
 set rateprofile_name = NEW 2026
 set thr_mid = 35
 set thr_expo = 15

@@ -2,8 +2,8 @@
 #$ FIRMWARE_VERSION: 4.5
 #$ CATEGORY: OSD
 #$ STATUS: EXPERIMENTAL
-#$ KEYWORDS:freestyle, bando, sbang, RanxFPV, OSD
-#$ AUTHOR: RanxFPV 
+#$ KEYWORDS: freestyle, bando, sbang, RanxFPV, OSD
+#$ AUTHOR: RanxFPV
 
 #$ PARSER: MARKED
 
@@ -13,17 +13,10 @@
 #$ DESCRIPTION: -----------
 #$ DESCRIPTION: Mon OSD, en cours de développement
 #$ DESCRIPTION: On va voir ce que cela donne
-#$ DESCRIPTION: 
-#$ DESCRIPTION: [YouTube](www.youtube.com/@RanxFPV)
-#$ DESCRIPTION: 
-#$ DESCRIPTION: [Instagram]
-#$ DESCRIPTION: 
-#$ DESCRIPTION: 
 #$ DESCRIPTION:
+#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV)
 #$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: 
-#$ DESCRIPTION:
-#$ WARNING: This rate preset will overwrite all your OSD 
+#$ WARNING: This OSD preset will overwrite all your OSD
 #$ DISCUSSION: https://github.com/goulvant/betaflight/pulls
 
 
