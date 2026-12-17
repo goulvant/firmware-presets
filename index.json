@@ -165,7 +165,7 @@
   "presets": [
     {
       "fullPath": "presets/4.5/modes/RanxFPV_modes.txt",
-      "hash": "b7423b73cbf37a7f225de7f1a43a182f64127724b9313d25db97ba0da75fe98f",
+      "hash": "74aebccc991f9d6b913ea896443496b5883f11a05eb9c1297b151af24bf7a62e",
       "title": "RanxFPV Modes (TX15 ELRS)",
       "firmware_version": [
         "4.5"
@@ -184,7 +184,7 @@
     },
     {
       "fullPath": "presets/4.5/osd/RanxFPV_OSD.txt",
-      "hash": "77e826337856303b6095ad125e68f93b37d9385d01699884dd58b7148dad7fd5",
+      "hash": "64c641a63dd71ba714d3e2d1ebaa311084452939619059bdedc0ff28de63a620",
       "title": "RanxFPV OSD HD (DJI O3 / O4)",
       "firmware_version": [
         "4.5"
@@ -222,7 +222,7 @@
     },
     {
       "fullPath": "presets/4.5/rates/RanxFPV_Rates.txt",
-      "hash": "0a8528d93dd46c1a052a0db6647283764ebea389b66947ac24864448cd1724ec",
+      "hash": "2ac5d53b68bb25652f3ad040bc4aa09b8873540969bb15da596aab3fe99fbf67",
       "title": "RanxFPV Rates",
       "firmware_version": [
         "4.5"

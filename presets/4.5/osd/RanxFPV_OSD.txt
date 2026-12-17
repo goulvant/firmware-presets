@@ -15,7 +15,7 @@
 #$ DESCRIPTION:
 #$ DESCRIPTION: <br>
 #$ DESCRIPTION:
-#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_youtube.png" height="30px" style="margin-right: 10px;"/></a><a href="https://www.instagram.com/franck_goulvant"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_instagram.png" height="30px"/></a>
+#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_youtube.png" height="18px" style="margin-right: 8px;"/></a><a href="https://www.instagram.com/franck_goulvant"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_instagram.png" height="18px"/></a>
 #$ WARNING: Ce preset remplace la disposition et les alarmes OSD.
 #$ DISCUSSION: https://github.com/goulvant/firmware-presets
 
