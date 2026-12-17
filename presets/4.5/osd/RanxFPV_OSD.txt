@@ -8,13 +8,10 @@
 #$ PARSER: MARKED
 
 #$ DESCRIPTION: <img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/>
-#$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV OSD HD (DJI O3 / O4)
-#$ DESCRIPTION: ----------------------------
-#$ DESCRIPTION: Layout OSD HD 53x20 commun à tous mes quads DJI O3 et O4 Pro (ne touche pas aux ports UART).
-#$ DESCRIPTION:
+#$ DESCRIPTION: <br />
+#$ DESCRIPTION: **RanxFPV OSD HD (DJI O3 / O4)**<br />
+#$ DESCRIPTION: Layout OSD HD 53x20 commun à tous mes quads DJI O3 et O4 Pro (ne touche pas aux ports UART).<br /><br />
 #$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV) · [Instagram](https://www.instagram.com/franck_goulvant)
-#$ DESCRIPTION: <br /><br />
 #$ WARNING: Ce preset remplace la disposition et les alarmes OSD.
 #$ DISCUSSION: https://github.com/goulvant/firmware-presets
 

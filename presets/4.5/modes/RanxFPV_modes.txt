@@ -8,13 +8,10 @@
 #$ PARSER: MARKED
 
 #$ DESCRIPTION: <img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/>
-#$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV Modes (TX15 Max ELRS)
-#$ DESCRIPTION: -----------------------------
-#$ DESCRIPTION: Modes communs à tous mes quads : ARM (AUX1/AUX3), ANGLE (AUX5), BEEPER (AUX2/AUX6), Turtle Mode (AUX3).
-#$ DESCRIPTION:
+#$ DESCRIPTION: <br />
+#$ DESCRIPTION: **RanxFPV Modes (TX15 Max ELRS)**<br />
+#$ DESCRIPTION: Modes communs à tous mes quads : ARM (AUX1/AUX3), ANGLE (AUX5), BEEPER (AUX2/AUX6), Turtle Mode (AUX3).<br /><br />
 #$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV) · [Instagram](https://www.instagram.com/franck_goulvant)
-#$ DESCRIPTION: <br /><br />
 #$ WARNING: Ce preset remplace les modes AUX 0 à 9.
 #$ DISCUSSION: https://github.com/goulvant/firmware-presets
 

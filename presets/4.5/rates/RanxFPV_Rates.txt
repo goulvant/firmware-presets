@@ -8,15 +8,12 @@
 #$ PARSER: MARKED
 
 #$ DESCRIPTION: <img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/>
-#$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV Rates (ACTUAL)
-#$ DESCRIPTION: ----------------------
+#$ DESCRIPTION: <br />
+#$ DESCRIPTION: **RanxFPV Rates (ACTUAL)**<br />
 #$ DESCRIPTION: Roll / Pitch : Center 180 · Max 630 · Expo 0.10<br />
 #$ DESCRIPTION: Yaw : Center 140 · Max 630 · Expo 0.25<br />
-#$ DESCRIPTION: Throttle : linéaire (mid 50 / expo 0)
-#$ DESCRIPTION:
+#$ DESCRIPTION: Throttle : linéaire (mid 50 / expo 0)<br /><br />
 #$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV) · [Instagram](https://www.instagram.com/franck_goulvant)
-#$ DESCRIPTION: <br /><br />
 #$ WARNING: Ce preset remplace le rateprofile 0 et le sélectionne.
 #$ DISCUSSION: https://github.com/goulvant/firmware-presets
 
