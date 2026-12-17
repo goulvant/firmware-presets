@@ -7,22 +7,24 @@
 
 #$ PARSER: MARKED
 
-#$ DESCRIPTION: <img src="https://yt3.googleusercontent.com/CyqPWp-RBkk5h-LCpf77HwqArMf4IuZ4fGdJ-Juh7U3G69BR2Od7QIeYovmKzejvJQvP_Dx4WEs=s160-c-k-c0x00ffffff-no-rj" width="150px" style="margin-left: auto; margin-right: auto; display: block;"/>
+#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/>
 #$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV Modes
-#$ DESCRIPTION: -------------
-#$ DESCRIPTION: Mes MODES, en cours de développement
-#$ DESCRIPTION: On va voir ce que cela donne
+#$ DESCRIPTION: RanxFPV Modes (TX15 Max ELRS)
+#$ DESCRIPTION: -----------------------------
+#$ DESCRIPTION: Modes communs à tous mes quads : ARM (AUX1/AUX3), ANGLE (AUX5), BEEPER (AUX2/AUX6), Turtle Mode (AUX3).
 #$ DESCRIPTION:
-#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV)
+#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV) · [Instagram](https://www.instagram.com/franck_goulvant)
 #$ DESCRIPTION: <br /><br />
-#$ WARNING: This modes preset will overwrite your AUX modes
-#$ DISCUSSION: https://github.com/goulvant/betaflight/pulls
+#$ WARNING: Ce preset remplace les modes AUX 0 à 9.
+#$ DISCUSSION: https://github.com/goulvant/firmware-presets
 
 aux 0 0 0 1800 2100 0 0
 aux 1 0 2 1800 2100 0 0
 aux 2 0 2 900 1200 0 0
-aux 3 13 5 1800 2100 0 0
-aux 4 13 5 900 1200 0 0
-aux 5 35 2 1800 2100 0 0
-aux 6 35 2 900 1200 0 0
+aux 3 1 4 900 1200 0 0
+aux 4 1 4 1800 2100 0 0
+aux 5 13 5 1800 2100 0 0
+aux 6 13 5 900 1200 0 0
+aux 7 13 1 1800 2100 0 0
+aux 8 35 2 1800 2100 0 0
+aux 9 35 2 900 1200 0 0

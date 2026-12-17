@@ -147,10 +147,14 @@
       "RanxFPV"
     ],
     "keywords": [
+      "ACTUAL",
       "bando",
       "crash",
+      "DJI",
       "freestyle",
       "MODES",
+      "O3",
+      "O4",
       "OSD",
       "RanxFPV",
       "rates",
@@ -161,7 +165,7 @@
   "presets": [
     {
       "fullPath": "presets/4.5/modes/RanxFPV_modes.txt",
-      "hash": "a6bccd322bfc909f79915c1970cec9f18a21a1461c0e1f6aaf75dedbca09df25",
+      "hash": "bcde13c5c5bdede043ef130a199ab04fe79dd46d5ba02b367283e485b214a88d",
       "title": "RanxFPV Modes (TX15 ELRS)",
       "firmware_version": [
         "4.5"
@@ -180,8 +184,8 @@
     },
     {
       "fullPath": "presets/4.5/osd/RanxFPV_OSD.txt",
-      "hash": "23dee42759480504e886244e73fe3eddb90081ae1e544fcb31736b8d90b1943e",
-      "title": "RanxFPV OSD",
+      "hash": "a5d39dd5dd0d3193090d15eba86a734d62d643cb524fee5aa91893b291357c1b",
+      "title": "RanxFPV OSD HD (DJI O3 / O4)",
       "firmware_version": [
         "4.5"
       ],
@@ -192,7 +196,10 @@
         "bando",
         "sbang",
         "RanxFPV",
-        "OSD"
+        "OSD",
+        "DJI",
+        "O3",
+        "O4"
       ],
       "author": "RanxFPV",
       "priority": 0
@@ -215,7 +222,7 @@
     },
     {
       "fullPath": "presets/4.5/rates/RanxFPV_Rates.txt",
-      "hash": "db1336325e609e09142bdc4b1066c44de5bd5d2773fcea7eb6ac8a441740be08",
+      "hash": "93b85eb9f536c8d4243e1f178cb44901a22584a18e0fce946a854dabc5ce89f7",
       "title": "RanxFPV Rates",
       "firmware_version": [
         "4.5"
@@ -224,6 +231,7 @@
       "status": "EXPERIMENTAL",
       "keywords": [
         "rates",
+        "ACTUAL",
         "freestyle",
         "bando",
         "sbang",

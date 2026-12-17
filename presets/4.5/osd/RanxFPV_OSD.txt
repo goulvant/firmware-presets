@@ -1,35 +1,45 @@
-#$ TITLE: RanxFPV OSD
+#$ TITLE: RanxFPV OSD HD (DJI O3 / O4)
 #$ FIRMWARE_VERSION: 4.5
 #$ CATEGORY: OSD
 #$ STATUS: EXPERIMENTAL
-#$ KEYWORDS: freestyle, bando, sbang, RanxFPV, OSD
+#$ KEYWORDS: freestyle, bando, sbang, RanxFPV, OSD, DJI, O3, O4
 #$ AUTHOR: RanxFPV
 
 #$ PARSER: MARKED
 
-#$ DESCRIPTION: <img src="https://yt3.googleusercontent.com/CyqPWp-RBkk5h-LCpf77HwqArMf4IuZ4fGdJ-Juh7U3G69BR2Od7QIeYovmKzejvJQvP_Dx4WEs=s160-c-k-c0x00ffffff-no-rj" width="150px" style="margin-left: auto; margin-right: auto; display: block;"/>
+#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/>
 #$ DESCRIPTION: <br /><br />
-#$ DESCRIPTION: RanxFPV OSD
-#$ DESCRIPTION: -----------
-#$ DESCRIPTION: Mon OSD, en cours de développement
-#$ DESCRIPTION: On va voir ce que cela donne
+#$ DESCRIPTION: RanxFPV OSD HD (DJI O3 / O4)
+#$ DESCRIPTION: ----------------------------
+#$ DESCRIPTION: Layout OSD HD 53x20 commun à tous mes quads DJI O3 et O4 Pro (ne touche pas aux ports UART).
 #$ DESCRIPTION:
-#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV)
+#$ DESCRIPTION: [YouTube](https://www.youtube.com/@RanxFPV) · [Instagram](https://www.instagram.com/franck_goulvant)
 #$ DESCRIPTION: <br /><br />
-#$ WARNING: This OSD preset will overwrite all your OSD
-#$ DISCUSSION: https://github.com/goulvant/betaflight/pulls
+#$ WARNING: Ce preset remplace la disposition et les alarmes OSD.
+#$ DISCUSSION: https://github.com/goulvant/firmware-presets
 
+#$ OPTION BEGIN (CHECKED): Activer Canvas HD 53x20 (MSP DisplayPort)
+feature OSD
+set osd_displayport_device = MSP
+set vcd_video_system = HD
+set osd_canvas_width = 53
+set osd_canvas_height = 20
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Définir pilot_name = RanxFPV
+set pilot_name = RanxFPV
+#$ OPTION END
 
 set osd_warn_bitmask = 49981
 set osd_link_quality_alarm = 40
-set osd_rssi_dbm_alarm = -98
+set osd_rssi_dbm_alarm = -105
 set osd_alt_alarm = 140
 set osd_tim2 = 1
 set osd_vbat_pos = 14944
-set osd_rssi_pos = 586
-set osd_link_quality_pos = 15976
-set osd_link_tx_power_pos = 1633
-set osd_rssi_dbm_pos = 15971
+set osd_rssi_pos = 394
+set osd_link_quality_pos = 15983
+set osd_link_tx_power_pos = 1409
+set osd_rssi_dbm_pos = 15977
 set osd_tim_2_pos = 14359
 set osd_flymode_pos = 15375
 set osd_anti_gravity_pos = 2
@@ -39,15 +49,16 @@ set osd_crosshairs_pos = 313
 set osd_ah_sbar_pos = 239
 set osd_ah_pos = 111
 set osd_current_pos = 385
-set osd_mah_drawn_pos = 577
-set osd_craft_name_pos = 2048
+set osd_mah_drawn_pos = 385
+set osd_craft_name_pos = 0
+set osd_pilot_name_pos = 2048
 set osd_home_dir_pos = 14370
 set osd_altitude_pos = 1
-set osd_warnings_pos = 14516
-set osd_avg_cell_voltage_pos = 14967
-set osd_battery_usage_pos = 608
-set osd_disarmed_pos = 14711
-set osd_flip_arrow_pos = 14810
-set osd_sys_lq_pos = 622
-set osd_sys_warnings_pos = 14900
+set osd_warnings_pos = 14549
+set osd_avg_cell_voltage_pos = 14968
+set osd_battery_usage_pos = 384
+set osd_disarmed_pos = 14679
+set osd_flip_arrow_pos = 14714
+set osd_sys_lq_pos = 398
+set osd_sys_warnings_pos = 14740
 set osd_stat_bitmask = 1090520800
