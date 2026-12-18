@@ -20,7 +20,7 @@
 #$ DESCRIPTION:
 #$ DESCRIPTION: <br>
 #$ DESCRIPTION:
-#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_youtube.png" width="110px" height="18px" style="width: 110px; height: 18px; margin-right: 8px;"/></a><a href="https://www.instagram.com/franck_goulvant"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_instagram.png" width="142px" height="18px" style="width: 142px; height: 18px;"/></a>
+#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_youtube.png" width="146px" height="24px" style="width: 146px; height: 24px; margin-right: 10px;"/></a><a href="https://www.instagram.com/franck_goulvant"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_instagram.png" width="190px" height="24px" style="width: 190px; height: 24px;"/></a>
 #$ WARNING: Prévu pour FC F7/H7 (8k/8k) et moteurs 14 pôles en Props Out + DShot600 Bidirectionnel. Ne modifie pas les ports UART ni le réordonnancement moteur.
 #$ DISCUSSION: https://github.com/goulvant/firmware-presets
 
@@ -101,6 +101,6 @@ beacon RX_LOST
 beacon RX_SET
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): Blackbox désactiver GPS (uniquement si build avec GPS)
+#$ OPTION BEGIN (CHECKED): Blackbox désactiver GPS (décocher si erreur sur build sans GPS)
 set blackbox_disable_gps = ON
 #$ OPTION END
