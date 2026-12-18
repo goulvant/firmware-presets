@@ -16,7 +16,7 @@
 #$ DESCRIPTION: * **Configuration :** boucle 8k/8k, armement 180°, OSD, Airmode, Télémétrie, beepers silencieux
 #$ DESCRIPTION: * **Batterie 6S :** 4.40V max / 3.50V alerte / 3.25V min, tension par cellule, VBat Sag Comp 100%
 #$ DESCRIPTION: * **Receiver & Moteurs :** AETR1234, CRSF, deadband 3, Props Out, DShot600 Bidirectionnel (14 pôles)
-#$ DESCRIPTION: * **Blackbox :** SPI Flash 1/2 (4 kHz), sans bat/alt/rssi (+ options debug & Crash Recovery ci-dessous)
+#$ DESCRIPTION: * **Blackbox :** SPI Flash 1/2 (4 kHz), debug `FFT_FREQ` (+ `gyroUnfilt` natif BF 4.5), sans bat/alt/rssi
 #$ DESCRIPTION:
 #$ DESCRIPTION: <br>
 #$ DESCRIPTION:
@@ -62,9 +62,10 @@ set dshot_bidir = ON
 set motor_pwm_protocol = DSHOT600
 set motor_poles = 14
 
-# Blackbox (Onboard Flash 4 kHz)
+# Blackbox (Onboard Flash 4 kHz + FFT_FREQ)
 set blackbox_device = SPIFLASH
 set blackbox_sample_rate = 1/2
+set debug_mode = FFT_FREQ
 set blackbox_disable_bat = ON
 set blackbox_disable_alt = ON
 set blackbox_disable_rssi = ON
@@ -72,15 +73,6 @@ set blackbox_disable_rssi = ON
 # PID Profile 0 — VBat Sag Compensation 100%
 profile 0
 set vbat_sag_compensation = 100
-
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Debug Blackbox
-#$ OPTION BEGIN (CHECKED): GYRO_SCALED (gyro brut 3 axes pour PIDToolBox Pro)
-set debug_mode = GYRO_SCALED
-#$ OPTION END
-#$ OPTION BEGIN (UNCHECKED): FFT_FREQ (suivi des filtres Dynamic Notch)
-set debug_mode = FFT_FREQ
-#$ OPTION END
-#$ OPTION_GROUP END
 
 #$ OPTION BEGIN (CHECKED): Dynamic Idle 32 (onglet PID Tuning, 5" Bando)
 profile 0
