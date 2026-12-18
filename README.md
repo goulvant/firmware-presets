@@ -47,16 +47,10 @@
 
 ---
 
-## Ressources complémentaires
-
-* **[Ranx_BFBBExplorer_Workspace.json](Ranx_BFBBExplorer_Workspace.json)** — Workspace personnalisé pour **Betaflight Blackbox Explorer**.
-
----
-
 ## Sécurité & utilisation
 
 * Ces presets **ne modifient pas** les ports UART (`serial`), la calibration tension/courant ni le réordonnancement moteur (`motor_output_reordering`).
-* Après application sur un nouveau build, vérifie toujours **sans hélices** le sens de rotation des moteurs (Props Out), l'ordre des moteurs et le bon fonctionnement des inters (ARM / Turtle / Beeper).
+* Après application sur un nouveau build, vérifie toujours le sens de rotation des moteurs (Props Out), l'ordre des moteurs et le bon fonctionnement des inters (ARM / Turtle / Beeper).
 
 ---
 
