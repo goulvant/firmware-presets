@@ -1,0 +1,106 @@
+#$ TITLE: RanxFPV Base & Bando Setup
+#$ FIRMWARE_VERSION: 4.5
+#$ CATEGORY: OTHER
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: bando, freestyle, sbang, RanxFPV, F7, H7, ELRS, DShot600, Blackbox, crash recovery
+#$ AUTHOR: RanxFPV
+
+#$ PARSER: MARKED
+
+#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/ranxfpv_logo.png" width="180px" style="margin-left: auto; margin-right: auto; display: block;"/></a>
+#$ DESCRIPTION:
+#$ DESCRIPTION: ### RanxFPV Base & Bando Setup (5" / 7" F7 / H7)
+#$ DESCRIPTION:
+#$ DESCRIPTION: Configuration commune à tous mes quads 6S bando (F7/H7, Voltara/AM32, ELRS CRSF) :
+#$ DESCRIPTION:
+#$ DESCRIPTION: * **Configuration :** boucle 8k/8k, armement 180°, OSD, Airmode, Télémétrie, beepers silencieux
+#$ DESCRIPTION: * **Batterie 6S :** 4.40V max / 3.50V alerte / 3.25V min, tension par cellule, VBat Sag Comp 100%
+#$ DESCRIPTION: * **Receiver & Moteurs :** AETR1234, CRSF, deadband 3, Props Out, DShot600 Bidirectionnel (14 pôles)
+#$ DESCRIPTION: * **Blackbox :** SPI Flash 1/2 (4 kHz), sans bat/alt/rssi (+ options debug & Crash Recovery ci-dessous)
+#$ DESCRIPTION:
+#$ DESCRIPTION: <br>
+#$ DESCRIPTION:
+#$ DESCRIPTION: <a href="https://www.youtube.com/@RanxFPV"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_youtube.png" width="110px" height="18px" style="width: 110px; height: 18px; margin-right: 8px;"/></a><a href="https://www.instagram.com/franck_goulvant"><img src="https://raw.githubusercontent.com/goulvant/firmware-presets/RanxFPV/misc/assets/badge_instagram.png" width="142px" height="18px" style="width: 142px; height: 18px;"/></a>
+#$ WARNING: Prévu pour FC F7/H7 (8k/8k) et moteurs 14 pôles en Props Out + DShot600 Bidirectionnel. Ne modifie pas les ports UART ni le réordonnancement moteur.
+#$ DISCUSSION: https://github.com/goulvant/firmware-presets
+
+# Configuration (F7/H7 8k/8k + Bando 180° + Features)
+set pid_process_denom = 1
+set small_angle = 180
+feature OSD
+feature AIRMODE
+feature TELEMETRY
+
+# Beepers silencieux (conserve le buzzer manuel AUX2/AUX6)
+beeper -ARMING_GPS_FIX
+beeper -BAT_LOW
+beeper -GPS_STATUS
+beeper -READY_BEEP
+beeper -DISARM_REPEAT
+beeper -ARMED
+beeper -ON_USB
+beeper -BLACKBOX_ERASE
+beeper -CAM_CONNECTION_OPEN
+beeper -CAM_CONNECTION_CLOSE
+
+# Power & Battery (6S / LiHV compatible)
+set vbat_max_cell_voltage = 440
+set vbat_warning_cell_voltage = 350
+set vbat_min_cell_voltage = 325
+set report_cell_voltage = ON
+
+# Receiver (ELRS CRSF AETR1234)
+map AETR1234
+feature RX_SERIAL
+set serialrx_provider = CRSF
+set deadband = 3
+set yaw_deadband = 3
+
+# Motors (Props Out + DShot600 Bidir)
+set yaw_motors_reversed = ON
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT600
+set motor_poles = 14
+
+# Blackbox (Onboard Flash 4 kHz)
+set blackbox_device = SPIFLASH
+set blackbox_sample_rate = 1/2
+set blackbox_disable_bat = ON
+set blackbox_disable_alt = ON
+set blackbox_disable_rssi = ON
+
+# PID Profile 0 — VBat Sag Compensation 100%
+profile 0
+set vbat_sag_compensation = 100
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Debug Blackbox
+#$ OPTION BEGIN (CHECKED): FFT_FREQ (suivi des filtres Dynamic Notch)
+set debug_mode = FFT_FREQ
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): GYRO_SCALED (gyro brut 3 axes pour PIDToolBox Pro)
+set debug_mode = GYRO_SCALED
+#$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (CHECKED): Dynamic Idle 32 (onglet PID Tuning, 5" Bando)
+profile 0
+set dyn_idle_min_rpm = 32
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Crash Recovery / Anti-Crash (80 / 600 / 500 / 200)
+profile 0
+set crash_dthreshold = 80
+set crash_gthreshold = 600
+set crash_setpoint_threshold = 500
+set crash_recovery_rate = 200
+set crash_recovery = ON
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): DShot Beacon moteurs (secours sans buzzer)
+beacon RX_LOST
+beacon RX_SET
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Blackbox désactiver GPS (uniquement si build avec GPS)
+set blackbox_disable_gps = ON
+#$ OPTION END

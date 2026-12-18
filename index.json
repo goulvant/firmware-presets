@@ -143,29 +143,32 @@
       "RATES"
     ],
     "author": [
-      "Krhom",
       "RanxFPV"
     ],
     "keywords": [
       "ACTUAL",
       "bando",
-      "crash",
+      "Blackbox",
+      "crash recovery",
       "DJI",
+      "DShot600",
+      "ELRS",
+      "F7",
       "freestyle",
+      "H7",
       "MODES",
       "O3",
       "O4",
       "OSD",
       "RanxFPV",
       "rates",
-      "recovery",
       "sbang"
     ]
   },
   "presets": [
     {
       "fullPath": "presets/4.5/modes/RanxFPV_modes.txt",
-      "hash": "74aebccc991f9d6b913ea896443496b5883f11a05eb9c1297b151af24bf7a62e",
+      "hash": "744c90ff8b7a6d29aec5311348d71dda3845176d108ae5139e984fc5377a95ae",
       "title": "RanxFPV Modes (TX15 ELRS)",
       "firmware_version": [
         "4.5"
@@ -184,7 +187,7 @@
     },
     {
       "fullPath": "presets/4.5/osd/RanxFPV_OSD.txt",
-      "hash": "64c641a63dd71ba714d3e2d1ebaa311084452939619059bdedc0ff28de63a620",
+      "hash": "559112037c287a50ab000995aa6573856facad1fa0f3873ad36365489ade0ae8",
       "title": "RanxFPV OSD HD (DJI O3 / O4)",
       "firmware_version": [
         "4.5"
@@ -205,24 +208,32 @@
       "priority": 0
     },
     {
-      "fullPath": "presets/4.5/other/CRASH_RECOVERY.txt",
-      "hash": "c4d1a3112486affd411c43703e98a474f143cbdecbafbe7bd871cfcbcbe60ed6",
-      "title": "ANTI-CRASH / CRASH RECOVERY",
+      "fullPath": "presets/4.5/other/RanxFPV_Bando_Setup.txt",
+      "hash": "8d9ee0c321a7a602630fd5589a2dc067b310fbb58f8a4b6015dd26b751c94ff3",
+      "title": "RanxFPV Base & Bando Setup",
       "firmware_version": [
         "4.5"
       ],
       "category": "OTHER",
       "status": "EXPERIMENTAL",
       "keywords": [
-        "crash",
-        "recovery"
+        "bando",
+        "freestyle",
+        "sbang",
+        "RanxFPV",
+        "F7",
+        "H7",
+        "ELRS",
+        "DShot600",
+        "Blackbox",
+        "crash recovery"
       ],
-      "author": "Krhom",
+      "author": "RanxFPV",
       "priority": 0
     },
     {
       "fullPath": "presets/4.5/rates/RanxFPV_Rates.txt",
-      "hash": "2ac5d53b68bb25652f3ad040bc4aa09b8873540969bb15da596aab3fe99fbf67",
+      "hash": "c79964140a11ddedd122d78d981dac7e5639ce7f297eabd6553ec465232a69b4",
       "title": "RanxFPV Rates",
       "firmware_version": [
         "4.5"
