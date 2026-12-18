@@ -74,11 +74,11 @@ profile 0
 set vbat_sag_compensation = 100
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Debug Blackbox
-#$ OPTION BEGIN (CHECKED): FFT_FREQ (suivi des filtres Dynamic Notch)
-set debug_mode = FFT_FREQ
-#$ OPTION END
-#$ OPTION BEGIN (UNCHECKED): GYRO_SCALED (gyro brut 3 axes pour PIDToolBox Pro)
+#$ OPTION BEGIN (CHECKED): GYRO_SCALED (gyro brut 3 axes pour PIDToolBox Pro)
 set debug_mode = GYRO_SCALED
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): FFT_FREQ (suivi des filtres Dynamic Notch)
+set debug_mode = FFT_FREQ
 #$ OPTION END
 #$ OPTION_GROUP END
 
