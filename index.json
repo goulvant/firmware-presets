@@ -134,6 +134,9 @@
   },
   "uniqueValues": {
     "firmware_version": [
+      "2025.12",
+      "2026.12",
+      "2026.6",
       "4.5"
     ],
     "category": [
@@ -168,10 +171,13 @@
   "presets": [
     {
       "fullPath": "presets/4.5/modes/RanxFPV_modes.txt",
-      "hash": "e3d783bf4b11ec91216ad38c0ce15ec215e15f15b3ff04c57670088e598557fc",
+      "hash": "f9c2c919bf4e1933eb57a3cde4cfd868206d21d9c12e4bd513a25bc5f5a71f36",
       "title": "RanxFPV Modes (TX15 ELRS)",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "MODES",
       "status": "EXPERIMENTAL",
@@ -233,10 +239,13 @@
     },
     {
       "fullPath": "presets/4.5/rates/RanxFPV_Rates.txt",
-      "hash": "3b3bf231f5762bff7f23dfcdac5602c84504ecc999893ca9836a38d48f662fb8",
+      "hash": "6134110a46df3765beaeec14ceb772c801dabbf797a159a305022857d2b4b48d",
       "title": "RanxFPV Rates",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "RATES",
       "status": "EXPERIMENTAL",
